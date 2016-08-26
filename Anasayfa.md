@@ -3,10 +3,10 @@ Java (Swing, JDBC), MySQL kullanarak yaptım.
 
 "utf8_turkish_ci" character setini kullanarak "blog" adlı boş bir veritabanı oluşturunuz ve "[blog.sql](https://github.com/rahmanyazgan/BlogManager/blob/master/src/blog.sql)" dosyasını içe aktarınız.
 
-![](http://www.rahmanyazgan.com/wp/wp-content/uploads/2015/09/db01.png)
+![](http://oi67.tinypic.com/28krhw.jpg)
 
-![](http://www.rahmanyazgan.com/wp/wp-content/uploads/2015/09/db02.png)
+![](http://oi63.tinypic.com/1238y2f.jpg)
 
 BlogManager programından birkaç ekran görüntüsü:
-![](http://www.rahmanyazgan.com/wp/wp-content/uploads/2015/09/blog01.png)
-![](http://www.rahmanyazgan.com/wp/wp-content/uploads/2015/09/blog02.png)
+![](http://oi68.tinypic.com/25gxtf5.jpg)
+![](http://oi64.tinypic.com/283z0p.jpg)
